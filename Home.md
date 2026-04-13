@@ -29,7 +29,7 @@
 
 ## 3. Manager と Controller の連携（Enemy）
 
-「集団」を管理する `EnemyManager` と、「個」を制御する `EnemyController` の関係を読み解きます。
+「集団」を管理する `EnemyManager` と、「個」を制御する `EnemyController` 
 
 - **生成 (Spawn)**: `EnemyManager` が2次元配列 `enemys[column, row]` を作成し、敵をグリッド状に配置します。
 - **一斉移動**: 
