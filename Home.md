@@ -8,8 +8,8 @@
 
 - **GameManager**: ゲーム全体の状態（スコア、勝敗）を管理。
 - **EnemyManager**: 敵集団の生成と、集団としての動きを制御。
-- **PlayerController**: プレイヤーの操作と被弾処理。
 - **EnemyController**: 敵個別の移動処理と被弾処理。
+- **PlayerController**: プレイヤーの操作と被弾処理。
 - **BulletController**: 弾の物理的な移動と自動消滅。
 
 ---
